@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `cargo-binstall@latest` to 1.29.0.
+
 - Update `prek@latest` to 0.5.12.
 
 - Update `kache@latest` to 2.4.0.
