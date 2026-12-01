@@ -23,10 +23,32 @@
     }
   },
   "latest": {
-    "version": "0.20.0"
+    "version": "0.20.1"
   },
   "0.20": {
-    "version": "0.20.0"
+    "version": "0.20.1"
+  },
+  "0.20.1": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF4D3B9DB58C4B",
+      "hash": "1a9c10fab531141c4b6901db4eda38336528ffda28964b5fdc6ac20e0b95b308"
+    },
+    "aarch64_linux_gnu": {
+      "etag": "0x8DF4D3B9D09A647",
+      "hash": "8cc48dc9e2e62e5547cb644955da342d81ee05d3fd4fedb4a125776f1ae3caad"
+    },
+    "powerpc64le_linux_gnu": {
+      "etag": "0x8DF4D3BA2FB1216",
+      "hash": "b7186355b6009c17855ed7cae6cd580a01ab4ead3e5f64f356f2a26c935042c2"
+    },
+    "riscv64_linux_gnu": {
+      "etag": "0x8DF4D3BA3740F1B",
+      "hash": "787eb41f5ad67143fd6710ac2a347d4bc755fa7335cbb72c695d143c3ba78b26"
+    },
+    "s390x_linux_gnu": {
+      "etag": "0x8DF4D3BA35BFC07",
+      "hash": "5ba90ad93b6bfcb0ac7cde655fe97e2dd3355a08441a806711e7aa86f782466a"
+    }
   },
   "0.20.0": {
     "x86_64_linux_musl": {
