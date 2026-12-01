@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.90.12] - 2026-12-01
+
 - Fix compatibility with [parallel steps](https://github.blog/changelog/2026-06-25-actions-steps-can-now-be-run-in-parallel/). ([#2057](https://github.com/taiki-e/install-action/pull/2057), thanks @svix-jbrown)
 
 - Update `mise@latest` to 2026.11.16.
@@ -8236,7 +8238,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.11...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.12...HEAD
+[2.90.12]: https://github.com/taiki-e/install-action/compare/v2.90.11...v2.90.12
 [2.90.11]: https://github.com/taiki-e/install-action/compare/v2.90.10...v2.90.11
 [2.90.10]: https://github.com/taiki-e/install-action/compare/v2.90.9...v2.90.10
 [2.90.9]: https://github.com/taiki-e/install-action/compare/v2.90.8...v2.90.9
