@@ -27,6 +27,7 @@ tools+=(
   valgrind
 )
 
+stage_refs=''
 for tool in "${tools[@]}"; do
   (
     set -x
@@ -39,7 +40,9 @@ for tool in "${tools[@]}"; do
     git tag -f "${tool}"
     git checkout main
   )
-  refs+=",+refs/heads/releases/${tool},+refs/tags/${tool}"
+  branch_ref="+refs/heads/releases/${tool}"
+  stage_refs+=",${branch_ref}"
+  refs+=",${branch_ref},+refs/tags/${tool}"
 done
 
 set -x
@@ -83,5 +86,7 @@ git checkout main
 
 printf 'additional-refs: %s\n' "${refs}"
 if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
+  # Push the backing branches first to work around GitHub server error.
+  printf 'stage-refs=%s\n' "${stage_refs#,}" >>"${GITHUB_OUTPUT}"
   printf 'additional-refs=%s\n' "${refs}" >>"${GITHUB_OUTPUT}"
 fi
