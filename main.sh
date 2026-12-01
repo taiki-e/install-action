@@ -665,7 +665,8 @@ if [[ "${host_os}" == "windows" ]]; then
 fi
 install_action_dir="${home}/.install-action"
 mkdir -p -- "${install_action_dir}"
-tmp_dir="$(mktemp -p "${install_action_dir}" -d)"
+tmp_dir="$(mktemp -d "${install_action_dir}/tmp.XXXXXXXXXX")"
+trap -- 'rm -rf -- "${tmp_dir}"' EXIT
 cargo_bin="${CARGO_HOME:-"${home}/.cargo"}/bin"
 cargo_path=$(type -P cargo || true)
 # If $CARGO_HOME does not exist, or cargo installed outside of $CARGO_HOME/bin
