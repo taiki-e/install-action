@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Fix compatibility with [parallel steps](https://github.blog/changelog/2026-06-25-actions-steps-can-now-be-run-in-parallel/). ([#2057](https://github.com/taiki-e/install-action/pull/2057), thanks @svix-jbrown)
+
 - Update `mise@latest` to 2026.11.16.
 
 - Update `gungraun-runner@latest` to 0.20.1.
