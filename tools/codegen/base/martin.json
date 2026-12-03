@@ -6,12 +6,12 @@
   "rust_crate": "${package}",
   "ignore": ["1.16.1"],
   "asset_name": "${package}-${rust_target}.tar.gz",
-  "bin": ["${package}${exe}", "${package}-cp${exe}"],
+  "bin": ["${package}${exe}"],
   "version_range": ">= 1.0.0",
   "signing": {
     "kind": {
       "gh-attestation": {
-        "signer-workflow": "${repo}/.github/workflows/ci.yml"
+        "signer-workflow": "${repo}/.github/workflows/release.yml"
       }
     }
   },
