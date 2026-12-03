@@ -7,6 +7,53 @@
   "0.6": {
     "version": "0.6.46"
   },
+  "0.6.47": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF51753C0A7ECC",
+      "hash": "9381f6449ed0d331e1089aed2a171a16368631b4c91340f3426b0e648bfd0892"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF51753BD91F17",
+      "hash": "652b93b6f053ddb559ed5696d5ff981550a00fb9a94a7031366093576b76dc13"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-x86_64-pc-windows-msvc.tar.gz",
+      "etag": "0x8DF5175544325A5",
+      "hash": "7c99db131807a7685ace5d43e31c7319a3f08772a8dc40b3b5061c3f6d288dc5"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF517541CE8097",
+      "hash": "de7dccca41695f1bdfecc7a1f2dc2840abd6035c6fad3a6eb9e87f489737f2c0"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF517543A811C8",
+      "hash": "d8f8808ceb263cf715ce2f957809604f1517ad633d5753592f55f44d03cd60f0"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-aarch64-pc-windows-msvc.tar.gz",
+      "etag": "0x8DF51755C3592ED",
+      "hash": "e288e04fdf7ba6cb1be183a672dead71d4a3126be222beec89b0787b62b26d3d"
+    },
+    "powerpc64le_linux_musl": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-powerpc64le-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF517540A6C0D2",
+      "hash": "3954f62c0b222dc9ae3ef1800708ebaecd7ee64ceb3e32b1bd5fe0aed9dac81d"
+    },
+    "riscv64_linux_musl": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-riscv64gc-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF517542C5A035",
+      "hash": "82de75fe522c671dbeba8de286d04c5637c689c22807b2bf28e8cb9dcac352de"
+    },
+    "s390x_linux_gnu": {
+      "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.47/cargo-hack-s390x-unknown-linux-gnu.tar.gz",
+      "etag": "0x8DF517548E88E38",
+      "hash": "00b5aa3b2c9c0b5e0ad14bb137b4a6b69ea30763221e9fd967eab7fbe0f4824c"
+    }
+  },
   "0.6.46": {
     "x86_64_linux_musl": {
       "url": "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.46/cargo-hack-x86_64-unknown-linux-musl.tar.gz",
