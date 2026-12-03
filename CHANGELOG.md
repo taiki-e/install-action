@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.90.13] - 2026-12-03
+
 - Update `wasm-tools@latest` to 1.264.0.
 
 - Update `uv@latest` to 0.13.12.
@@ -8262,7 +8264,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.12...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.13...HEAD
+[2.90.13]: https://github.com/taiki-e/install-action/compare/v2.90.12...v2.90.13
 [2.90.12]: https://github.com/taiki-e/install-action/compare/v2.90.11...v2.90.12
 [2.90.11]: https://github.com/taiki-e/install-action/compare/v2.90.10...v2.90.11
 [2.90.10]: https://github.com/taiki-e/install-action/compare/v2.90.9...v2.90.10
