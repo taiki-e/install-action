@@ -27,10 +27,65 @@
     }
   },
   "latest": {
-    "version": "2026.11.16"
+    "version": "2026.12.1"
   },
   "2026": {
-    "version": "2026.11.16"
+    "version": "2026.12.1"
+  },
+  "2026.12": {
+    "version": "2026.12.1"
+  },
+  "2026.12.2": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF510635A8046F",
+      "hash": "8fcf2b2397c9b01c3d1ebd3af93cd1eef100f40d19d8d0c4a3c3e3c80de79a10"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF51063C0D9CF9",
+      "hash": "5fab96af0a9082b28b7c96ad01145e9322321797c403a21632482a996c5a5cdb"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF510640AA6E1A",
+      "hash": "063484e2546b582fa9601f197cffd165b7f9b3899d5efd9601aa4da04221f212"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF51062A147472",
+      "hash": "2f5c21a6bd097808710a686964959ab9517057518e14d531e319bcf17e230821"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF51063A085C83",
+      "hash": "b24d58ea19dceb85c19847c6ea9fc8977e215f7f33b05036881703fb509370f9"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF5106412E3BB1",
+      "hash": "4a734b51ca109ea3203a71d0dccc2486727f065adcaa36e35853efb459a96401"
+    }
+  },
+  "2026.12.1": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF5066DF3272F6",
+      "hash": "886e1aa18ab6f8d00b12d19864a3ff1accc97473ab78e7dbc93fd9f9b4648cb4"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF5066E41F92AC",
+      "hash": "e6ffa0c48a63a75238f7ae3acf1a967a46edd7b28b5107cb0b694591ebfed51d"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF5066E744B682",
+      "hash": "7f1fe5e4d1d0af60111bd954508033c39e6ad2a4364e83d93a26dcf504b40cd5"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF5066D6AB2F24",
+      "hash": "62565bbba99cb07316cfb73fa3d710b0ee0617338a6b9585d6c918927c2c869b"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF5066E20D822F",
+      "hash": "6e4146328883ab8de77476e7944ee8003e623b3eaede36912ade3f2869ee1e58"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF5066E6830E5D",
+      "hash": "50f8ff0c2bd03a37dc501fbfd49d44a06d94194da29286972d42d953e2e38ffa"
+    }
   },
   "2026.12.0": {
     "x86_64_linux_musl": {
