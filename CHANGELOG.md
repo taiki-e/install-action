@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `cargo-semver-checks@latest` to 0.52.0.
+
 ## [2.90.12] - 2026-12-01
 
 - Fix compatibility with [parallel steps](https://github.blog/changelog/2026-06-25-actions-steps-can-now-be-run-in-parallel/). ([#2057](https://github.com/taiki-e/install-action/pull/2057), thanks @svix-jbrown)
