@@ -18,10 +18,35 @@
     }
   },
   "latest": {
-    "version": "3.14.1"
+    "version": "3.15.0"
   },
   "3": {
-    "version": "3.14.1"
+    "version": "3.15.0"
+  },
+  "3.15": {
+    "version": "3.15.0"
+  },
+  "3.15.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF4FB6FA5B235B",
+      "hash": "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF4FB6FB7E6E7C",
+      "hash": "443074cbeda9421d3733e33f2600f918f92a0e3386dfd012379a7c933f06e89d"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF4FB6F8F80F7D",
+      "hash": "78a8d36b2e43fb791f47e34a8185f0252da0111dba89f86bc66482d0815859a5"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4FB6F9ABA82E",
+      "hash": "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4FB6FB23B301",
+      "hash": "f47c095e05b61181986ae2043ff5025b6b7232ac194a75f519ab3f8e364653a9"
+    }
   },
   "3.14": {
     "version": "3.14.1"

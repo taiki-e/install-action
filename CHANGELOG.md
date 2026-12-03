@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `shfmt@latest` to 3.15.0.
+
 - Update `rafn@latest` to 0.2.0.
 
 - Update `prek@latest` to 0.6.0.
