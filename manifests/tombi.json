@@ -10,6 +10,42 @@
   "1.11": {
     "version": "1.11.3"
   },
+  "1.11.4": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF5111D939CBF0",
+      "hash": "6f9146498d2c3f8a1db9a4ea5b3b3e32ab1000c53d9392b6141aafc0c22d0b6b",
+      "bin": "tombi-cli-1.11.4-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF5111D888D3E8",
+      "hash": "50fa598299dc4f4fbd4cdbbfd6bde11c57fbf6853a65511099ad8c886ec2d01f",
+      "bin": "tombi-cli-1.11.4-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF5111D925E527",
+      "hash": "0a009e3c4ffbe34d02565c56f304a47d5b5a4caed83934c2c3d5d8f5279c1999"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF5111D880ED93",
+      "hash": "b87d2a5b98e3c489e290da7565173b9578f0bfdd0993b8dbba50396a92efabe8",
+      "bin": "tombi-cli-1.11.4-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF5111D881FDD6",
+      "hash": "b80f3efcb6ea9bab05b26855d1c4c2173bddbcf77da89494c0c04c62facaa92c",
+      "bin": "tombi-cli-1.11.4-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF5111D895221A",
+      "hash": "baf134d9a340404c0dc665db909aab4f3928532a49be7a5330ef2592179bf237"
+    }
+  },
   "1.11.3": {
     "x86_64_linux_musl": {
       "url": "https://github.com/tombi-toml/tombi/releases/download/v1.11.3/tombi-cli-1.11.3-x86_64-unknown-linux-musl.tar.gz",
