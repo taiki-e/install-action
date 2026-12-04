@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `kache@latest` to 2.5.0.
+
 - Update `cargo-minimal-versions@latest` to 0.1.40.
 
 - Update `cargo-llvm-cov@latest` to 0.9.3.
