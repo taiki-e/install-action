@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `biome@latest` to 2.6.10.
+
 ## [2.90.13] - 2026-12-03
 
 - Update `wasm-tools@latest` to 1.264.0.
