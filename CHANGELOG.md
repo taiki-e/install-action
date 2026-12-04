@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `tombi@latest` to 1.11.4.
+
 - Update `shellcheck@latest` to 0.12.0.
 
 - Update `release-plz@latest` to 0.5.0.
