@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `cargo-hack@latest` to 0.6.47.
+
 - Update `cargo-deny@latest` to 0.22.3.
 
 - Update `biome@latest` to 2.6.10.
