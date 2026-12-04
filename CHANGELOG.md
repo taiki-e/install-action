@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `shellcheck@latest` to 0.12.0.
+
 - Update `release-plz@latest` to 0.5.0.
 
 - Update `mise@latest` to 2026.12.2.
