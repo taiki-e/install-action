@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `wasmtime@latest` to 51.0.1.
+
 ## [2.90.14] - 2026-12-04
 
 - Update `tombi@latest` to 1.11.4.
