@@ -7,7 +7,7 @@ default-run = "generate-manifest"
 install-action-manifest-schema = { path = "../manifest-schema" }
 flate2 = "1"
 fs-err = "3"
-jiff = { version = "1.0", default-features = false, features = ["std", "serde"] }
+jiff = { version = "1", default-features = false, features = ["std", "serde"] }
 minisign-verify = "0.3"
 ring = "0.17"
 semver = { version = "1", features = ["serde"] }
