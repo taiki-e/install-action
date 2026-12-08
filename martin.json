@@ -2,10 +2,39 @@
   "rust_crate": "martin",
   "template": null,
   "latest": {
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "2": {
-    "version": "2.0.0"
+    "version": "2.1.0"
+  },
+  "2.1": {
+    "version": "2.1.0"
+  },
+  "2.1.0": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/maplibre/martin/releases/download/martin-v2.1.0/martin-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF54702B482A1B",
+      "hash": "01e355897713b97436481435efdc24cbfec8fab79d78a6efa605eea1b36069d1",
+      "bin": [
+        "martin"
+      ]
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/maplibre/martin/releases/download/martin-v2.1.0/martin-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF547029A7C1C4",
+      "hash": "87e96a57b3bd37b8d0fadf77e70094bd88f67dbd97f996a5494679b188f02517",
+      "bin": [
+        "martin"
+      ]
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/maplibre/martin/releases/download/martin-v2.1.0/martin-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF547028176766",
+      "hash": "8ba33e9bc51a2cecaf192a88b9731fc69aa46ea224ab636ae8d7bbee98df3427",
+      "bin": [
+        "martin"
+      ]
+    }
   },
   "2.0": {
     "version": "2.0.0"
