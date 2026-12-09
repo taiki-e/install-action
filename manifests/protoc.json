@@ -7,6 +7,43 @@
   "3": {
     "version": "3.36.2"
   },
+  "3.37.0": {
+    "x86_64_linux_gnu": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip",
+      "etag": "0x8DF56080DE10125",
+      "hash": "afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-x86_64.zip",
+      "etag": "0x8DF56080DF0A6FC",
+      "hash": "2ae4e1a0ca71e5739b744671869cce9fde774191d49da2fe88a945c2f8429cea"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip",
+      "etag": "0x8DF56080E3F58C7",
+      "hash": "52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54"
+    },
+    "aarch64_linux_gnu": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip",
+      "etag": "0x8DF56080D2B1908",
+      "hash": "65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-aarch_64.zip",
+      "etag": "0x8DF56080DB98156",
+      "hash": "72926acc267c6da43ae81b8d1ba099c700a6a453d517e44ee12980f05cd59be5"
+    },
+    "powerpc64le_linux_gnu": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-ppcle_64.zip",
+      "etag": "0x8DF56080D1797F6",
+      "hash": "8a6739dd9f8fff4bb7d246e7df883627b64956704c4327a8ab9ffaca30570708"
+    },
+    "s390x_linux_gnu": {
+      "url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-s390_64.zip",
+      "etag": "0x8DF56080D312CA9",
+      "hash": "781a146bf3a45e28c91133e0c7af4ffcfe3967d31180ada4e19dd51f2c633b00"
+    }
+  },
   "3.36": {
     "version": "3.36.2"
   },
