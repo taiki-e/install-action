@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.90.19] - 2026-12-10
+
 - Work around [GitHub Actions runner issue that `unzip` command sometimes unavailable](https://github.com/actions/runner-images/issues/15504) by using `7z`. ([#2080](https://github.com/taiki-e/install-action/pull/2080))
 
 - Update `mise@latest` to 2026.12.6.
@@ -8332,7 +8334,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.18...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.19...HEAD
+[2.90.19]: https://github.com/taiki-e/install-action/compare/v2.90.18...v2.90.19
 [2.90.18]: https://github.com/taiki-e/install-action/compare/v2.90.17...v2.90.18
 [2.90.17]: https://github.com/taiki-e/install-action/compare/v2.90.16...v2.90.17
 [2.90.16]: https://github.com/taiki-e/install-action/compare/v2.90.15...v2.90.16
