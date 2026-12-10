@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Work around [GitHub Actions runner issue that `unzip` command sometimes unavailable](https://github.com/actions/runner-images/issues/15504) by using `7z`. ([#2080](https://github.com/taiki-e/install-action/pull/2080))
+
 - Update `mise@latest` to 2026.12.6.
 
 ## [2.90.18] - 2026-12-09

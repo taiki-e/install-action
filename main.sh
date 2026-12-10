@@ -180,6 +180,10 @@ download_and_extract() {
           printf '::group::Install packages required for installation (unzip)\n'
           sys_install unzip
           printf '::endgroup::\n'
+        elif [[ "${host_os}" == 'windows' ]]; then
+          if ! type -P 7z >/dev/null; then
+            warn "this action requires unzip or 7z to install ${tool} on Windows"
+          fi
         else
           warn "this action requires unzip to install ${tool}"
         fi
@@ -216,7 +220,12 @@ download_and_extract() {
     else
       case "${url}" in
         *.zip)
-          unzip -q tmp
+          if ! type -P unzip >/dev/null && [[ "${host_os}" == 'windows' ]]; then
+            mv -- tmp tmp.zip
+            7z x tmp.zip -bso0 -bsp0
+          else
+            unzip -q tmp
+          fi
           for tmp in "${bin_in_archive[@]}"; do
             case "${tool}" in
               editorconfig-checker | oxfmt | yq) mv -- "${tmp}" "${bin_dir}/${tool}${exe}" ;;
@@ -941,6 +950,10 @@ for tool in "${tools[@]}"; do
           printf '::group::Install packages required for installation (unzip)\n'
           sys_install unzip
           printf '::endgroup::\n'
+        elif [[ "${host_os}" == 'windows' ]]; then
+          if ! type -P 7z >/dev/null; then
+            warn "this action requires unzip or 7z to install ${tool} on Windows"
+          fi
         else
           warn "this action requires unzip to install ${tool}"
         fi
@@ -949,7 +962,12 @@ for tool in "${tools[@]}"; do
       (
         cd -- "${tmp_dir}"
         download_and_checksum "${url}" "${checksum}"
-        unzip -q tmp
+        if ! type -P unzip >/dev/null && [[ "${host_os}" == 'windows' ]]; then
+          mv -- tmp tmp.zip
+          7z x tmp.zip -bso0 -bsp0
+        else
+          unzip -q tmp
+        fi
         mv -- "bin/protoc${exe}" "${bin_dir}/"
         mkdir -p -- "${include_dir}/"
         cp -r -- include/. "${include_dir}/"
