@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `rclone@latest` to 1.76.1.
+
 - Update `protoc@latest` to 3.37.0.
 
 - Update `d2@latest` to 0.11.0.
