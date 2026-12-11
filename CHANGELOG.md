@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.0] - 2026-12-11
+
 - Fix an issue where the `oxfmt` version was referenced with the `oxlint` version instead of the `oxfmt` version. ([#2081](https://github.com/taiki-e/install-action/pull/2081), thanks @rami3l)
 
 - Update `oxfmt@latest` to 0.82.0.
@@ -8348,7 +8350,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.90.19...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.0...HEAD
+[2.91.0]: https://github.com/taiki-e/install-action/compare/v2.90.19...v2.91.0
 [2.90.19]: https://github.com/taiki-e/install-action/compare/v2.90.18...v2.90.19
 [2.90.18]: https://github.com/taiki-e/install-action/compare/v2.90.17...v2.90.18
 [2.90.17]: https://github.com/taiki-e/install-action/compare/v2.90.16...v2.90.17
