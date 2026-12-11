@@ -10,6 +10,10 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Fix an issue where the `oxfmt` version was referenced with the `oxlint` version instead of the `oxfmt` version. ([#2081](https://github.com/taiki-e/install-action/pull/2081), thanks @rami3l)
+
+- Update `oxfmt@latest` to 0.82.0.
+
 - Update `tombi@latest` to 1.12.0.
 
 - Update `rclone@latest` to 1.76.1.
