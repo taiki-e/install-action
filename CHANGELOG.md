@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `mdbook-d2@latest` to 0.3.11.
+
 ## [2.91.0] - 2026-12-11
 
 - Fix an issue where the `oxfmt` version was referenced with the `oxlint` version instead of the `oxfmt` version. ([#2081](https://github.com/taiki-e/install-action/pull/2081), thanks @rami3l)
