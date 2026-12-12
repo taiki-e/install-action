@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.1] - 2026-12-12
+
 - Update `uv@latest` to 0.13.14.
 
 - Update `mdbook-d2@latest` to 0.3.11.
@@ -8354,7 +8356,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.0...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.1...HEAD
+[2.91.1]: https://github.com/taiki-e/install-action/compare/v2.91.0...v2.91.1
 [2.91.0]: https://github.com/taiki-e/install-action/compare/v2.90.19...v2.91.0
 [2.90.19]: https://github.com/taiki-e/install-action/compare/v2.90.18...v2.90.19
 [2.90.18]: https://github.com/taiki-e/install-action/compare/v2.90.17...v2.90.18
