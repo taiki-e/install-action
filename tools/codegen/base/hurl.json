@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/Orange-OpenSource/hurl",
+  "license_markdown": "[Apache-2.0](https://github.com/Orange-OpenSource/hurl/blob/master/LICENSE)",
+  "tag_prefix": "",
+  "rust_crate": "${package}",
+  "broken": [],
+  "asset_name": "${package}-${version}-${rust_target}.tar.gz",
+  "platform": {
+    "x86_64_linux_gnu": {},
+    "aarch64_linux_gnu": {},
+    "x86_64_macos": {},
+    "aarch64_macos": {},
+    "x86_64_windows": {
+      "asset_name": "${package}-${version}-${rust_target}.zip"
+    }
+  }
+}
