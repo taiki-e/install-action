@@ -27,6 +27,7 @@ glibc_pre_2_34_incompat=(
   cargo-vet
   deepsource
   espup
+  groma
   similarity-rs
   wait-for-them
   xbuild
