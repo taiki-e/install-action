@@ -8,12 +8,12 @@
   "bin": "${package}-${version}-${rust_target}/bin/${package}${exe}",
   "platform": {
     "x86_64_linux_gnu": {},
-    "aarch64_linux_gnu": {},
     "x86_64_macos": {},
-    "aarch64_macos": {},
     "x86_64_windows": {
       "asset_name": "${package}-${version}-${rust_target}.zip",
-      "bin": "${package}-${version}-${rust_target}/${package}${exe}"
-    }
+      "bin": "${package}${exe}"
+    },
+    "aarch64_linux_gnu": {},
+    "aarch64_macos": {}
   }
 }
