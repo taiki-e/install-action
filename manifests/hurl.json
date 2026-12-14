@@ -2,19 +2,24 @@
   "rust_crate": "hurl",
   "template": {
     "x86_64_linux_gnu": {
-      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-unknown-linux-gnu.tar.gz",
+      "bin": "hurl-${version}-x86_64-unknown-linux-gnu/bin/hurl"
     },
     "x86_64_macos": {
-      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-apple-darwin.tar.gz"
+      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-apple-darwin.tar.gz",
+      "bin": "hurl-${version}-x86_64-apple-darwin/bin/hurl"
     },
     "x86_64_windows": {
-      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-pc-windows-msvc.zip"
+      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-x86_64-pc-windows-msvc.zip",
+      "bin": "hurl-${version}-x86_64-pc-windows-msvc/hurl.exe"
     },
     "aarch64_linux_gnu": {
-      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-aarch64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-aarch64-unknown-linux-gnu.tar.gz",
+      "bin": "hurl-${version}-aarch64-unknown-linux-gnu/bin/hurl"
     },
     "aarch64_macos": {
-      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-aarch64-apple-darwin.tar.gz"
+      "url": "https://github.com/Orange-OpenSource/hurl/releases/download/${version}/hurl-${version}-aarch64-apple-darwin.tar.gz",
+      "bin": "hurl-${version}-aarch64-apple-darwin/bin/hurl"
     }
   },
   "latest": {
