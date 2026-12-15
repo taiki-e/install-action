@@ -2,13 +2,51 @@
   "rust_crate": null,
   "template": null,
   "latest": {
-    "version": "2.6.10"
+    "version": "2.6.11"
   },
   "2": {
-    "version": "2.6.10"
+    "version": "2.6.11"
   },
   "2.6": {
-    "version": "2.6.10"
+    "version": "2.6.11"
+  },
+  "2.6.11": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64-musl",
+      "etag": "0x8DF585D40AA717B",
+      "hash": "79a2aa4263eaea099f36d54718476eb419aea23baffc3b9bbcad157497c8a893",
+      "bin": "biome"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-x64",
+      "etag": "0x8DF585D4094DEDE",
+      "hash": "5f0719892639cbc60736db80f904a17dfbe678ac8828400c2aa6f568cae2f8ed",
+      "bin": "biome"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe",
+      "etag": "0x8DF585D4146A8EA",
+      "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
+      "bin": "biome.exe"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64-musl",
+      "etag": "0x8DF585D408B25C4",
+      "hash": "05e787e03ae6fab32f20da72cecfd46f9791ae5794358e7aafd2c3af8c21a770",
+      "bin": "biome"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-arm64",
+      "etag": "0x8DF585D40559D4D",
+      "hash": "d8242c51befc5685867cf6d103455e67a54a3de203f2287887806a95352f3f2b",
+      "bin": "biome"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-arm64.exe",
+      "etag": "0x8DF585D4100E2FD",
+      "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186",
+      "bin": "biome.exe"
+    }
   },
   "2.6.10": {
     "x86_64_linux_musl": {
