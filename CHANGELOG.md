@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `oxfmt@latest` to 0.83.0.
+
 - Update `yq@latest` to 4.55.1.
 
 - Update `uv@latest` to 0.13.15.
