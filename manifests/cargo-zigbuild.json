@@ -2,7 +2,48 @@
   "rust_crate": "cargo-zigbuild",
   "template": null,
   "latest": {
-    "version": "0.24.1"
+    "version": "0.25.0"
+  },
+  "0.25": {
+    "version": "0.25.0"
+  },
+  "0.25.0": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-x86_64-unknown-linux-musl.tar.xz",
+      "etag": "0x8DF58E0C94490F8",
+      "hash": "f9cc0d0a3d055ff276f097bf5fe0c879c674f27f1bd815fced4bdb0937264cb8",
+      "bin": "cargo-zigbuild-x86_64-unknown-linux-musl/cargo-zigbuild"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-x86_64-apple-darwin.tar.xz",
+      "etag": "0x8DF58E0C89DE7C5",
+      "hash": "43b453b50c2e0b977cdc4cd58f3e1c4bb83979e0b623cb7357d22eb7f2dab817",
+      "bin": "cargo-zigbuild-x86_64-apple-darwin/cargo-zigbuild"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF58E0C8DD1BB6",
+      "hash": "14fbe2081cef92567c09922cbcd7f6c16a72fa65677c1848f88333bf81b0575c",
+      "bin": "cargo-zigbuild.exe"
+    },
+    "aarch64_linux_gnu": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-aarch64-unknown-linux-gnu.tar.xz",
+      "etag": "0x8DF58E0C849491D",
+      "hash": "2ac02979554f9ef6ca8506e200294d5cc4eef9c641b56ea0826dd115d5b635f0",
+      "bin": "cargo-zigbuild-aarch64-unknown-linux-gnu/cargo-zigbuild"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-aarch64-apple-darwin.tar.xz",
+      "etag": "0x8DF58E0C7CD98D9",
+      "hash": "26c3350eee726b1c99d70035b709b74b98d0c34d75b74c078972779e5b8a173d",
+      "bin": "cargo-zigbuild-aarch64-apple-darwin/cargo-zigbuild"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF58E0C7DDC941",
+      "hash": "4015876968d083aab571daf1ce361de1c56efc8d6e6bb5b698a645d353f4ef2d",
+      "bin": "cargo-zigbuild.exe"
+    }
   },
   "0.24": {
     "version": "0.24.1"
