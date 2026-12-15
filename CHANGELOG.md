@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `cargo-zigbuild@latest` to 0.25.0.
+
 - Update `cargo-xwin@latest` to 0.25.0.
 
 - Update `cargo-vet@latest` to 0.10.5.
