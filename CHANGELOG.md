@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.2] - 2026-12-15
+
 - Update `oxfmt@latest` to 0.83.0.
 
 - Update `yq@latest` to 4.55.1.
@@ -8378,7 +8380,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.1...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.2...HEAD
+[2.91.2]: https://github.com/taiki-e/install-action/compare/v2.91.1...v2.91.2
 [2.91.1]: https://github.com/taiki-e/install-action/compare/v2.91.0...v2.91.1
 [2.91.0]: https://github.com/taiki-e/install-action/compare/v2.90.19...v2.91.0
 [2.90.19]: https://github.com/taiki-e/install-action/compare/v2.90.18...v2.90.19
