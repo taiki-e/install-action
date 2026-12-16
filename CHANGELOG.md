@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `vacuum@latest` to 0.43.2.
+
 - Update `protoc-gen-connect-openapi@latest` to 0.31.0.
 
 - Update `cargo-nextest@latest` to 0.9.154.
