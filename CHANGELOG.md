@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.3] - 2026-12-16
+
 - Update `mise@latest` to 2026.12.9.
 
 - Update `vacuum@latest` to 0.43.2.
@@ -8388,7 +8390,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.2...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.3...HEAD
+[2.91.3]: https://github.com/taiki-e/install-action/compare/v2.91.2...v2.91.3
 [2.91.2]: https://github.com/taiki-e/install-action/compare/v2.91.1...v2.91.2
 [2.91.1]: https://github.com/taiki-e/install-action/compare/v2.91.0...v2.91.1
 [2.91.0]: https://github.com/taiki-e/install-action/compare/v2.90.19...v2.91.0
