@@ -18,6 +18,7 @@ glibc_pre_2_39_incompat=(
 # version `GLIBC_2.35' not found
 glibc_pre_2_35_incompat=(
   "${glibc_pre_2_39_incompat[@]}"
+  hurl
   zola
 )
 # version `GLIBC_2.34' not found
