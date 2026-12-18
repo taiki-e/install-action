@@ -8,7 +8,7 @@ cd -- "$(dirname -- "$0")"/..
 # Get sha256 hash of rustup-init binaries
 
 # NB: Synch with main.sh.
-rustup_version=1.29.2
+rustup_version=1.29.4
 targets=(
   x86_64-unknown-linux-gnu
   x86_64-unknown-linux-musl
@@ -17,7 +17,7 @@ targets=(
   powerpc64le-unknown-linux-gnu
   powerpc64le-unknown-linux-musl
   riscv64gc-unknown-linux-gnu
-  # riscv64gc-unknown-linux-musl # tier 2 without host tools: TODO: https://github.com/rust-lang/rust/issues/156191
+  riscv64gc-unknown-linux-musl
   s390x-unknown-linux-gnu
   # s390x-unknown-linux-musl # tier 3
   x86_64-apple-darwin

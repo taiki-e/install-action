@@ -851,7 +851,7 @@ for tool in "${tools[@]}"; do
       else
         # https://github.com/rust-lang/rustup/tags
         # Run tools/rustup-hash.sh to get sha256 hash.
-        rustup_version=1.29.2
+        rustup_version=1.29.4
         # https://rust-lang.github.io/rustup/installation/other.html#manual-installation
         rust_target=''
         checksum=''
@@ -861,33 +861,33 @@ for tool in "${tools[@]}"; do
             case "${host_arch}" in
               x86_64)
                 case "${host_env}" in
-                  gnu) checksum=5be191e8c70a5007074254cb74d78dbfdd25cd5a61c27de7b8e5410122ec24f4 ;;
-                  musl) checksum=2ba97d668c06dc4b1884f2a3fa6f4cf14b9bd0c1db379af7e4f87a705ff19edd ;;
+                  gnu) checksum=dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13 ;;
+                  musl) checksum=a397e77f0ad7c5238e11a33ac1b3dfe93afe226fe58eea5193b137046c9e1fce ;;
                 esac
                 ;;
               aarch64)
                 case "${host_env}" in
-                  gnu) checksum=a9c168dbea81a84671c6b7a5c1795cb0eb699020110d107ddfca427bd797e697 ;;
-                  musl) checksum=7fdbb23acf6495efee2e371580c52b365917551b4835090a225c44ac30915235 ;;
+                  gnu) checksum=62688ed6e38d7331725d3d7d6029811188350be85d74f07f6edf22929a8a9125 ;;
+                  musl) checksum=d1a89ace81f633bc00a712e34a95fb4131609ac7f1f1719657742709b18116c7 ;;
                 esac
                 ;;
               powerpc64le)
                 case "${host_env}" in
-                  gnu) checksum=96d46b6164ff778288c789e7e94dd09ce55d35777043aabe4e7af1d99b04bd71 ;;
-                  musl) checksum=d0f97151d3ed165ca11c68b460cabf1b828dc605525ce68bb0ef8f62f78ac8b6 ;;
+                  gnu) checksum=63d4cd9ce9ed3378f2860aa1b2a1a2dad0670af1351666c6b504cd5d60c3bd23 ;;
+                  musl) checksum=311d984cabee8b21d34c16fe25ea377b7642b33b51689cca89afe1da0bf0a5cd ;;
                 esac
                 ;;
               riscv64)
                 rust_target="${host_arch}gc-unknown-${host_os}-${host_env}"
-                # riscv64gc-unknown-linux-musl is tier 2 without host tools
                 case "${host_env}" in
-                  gnu) checksum=1217772975cb864e12a2cad757cd27d7dcdbac3b490a05ad9b86b61ffa6a8b3b ;;
+                  gnu) checksum=a9a62c079b69cfe52bbd7cf24f0632235bdf05ea9137f4e50b475c453be85be2 ;;
+                  musl) checksum=08d450900e33b79fbfbca22717f109f6b71425533868592efe953b92bd2face7 ;;
                 esac
                 ;;
               s390x)
                 # s390x-unknown-linux-musl is tier 3
                 case "${host_env}" in
-                  gnu) checksum=c60999321d0363f6e4d75b646f59ba25feb41b20f872ffb3a46b9a9aea6da1fc ;;
+                  gnu) checksum=83f31340b5beb1ad56fd256b0137f5342e50ca093fb41f2eddd4c90d46b72f6e ;;
                 esac
                 ;;
             esac
@@ -895,15 +895,15 @@ for tool in "${tools[@]}"; do
           macos)
             rust_target="${host_arch}-apple-darwin"
             case "${host_arch}" in
-              x86_64) checksum=b9610730ddeef52765723847866fd1e3540b2bf7d5ab0c324aa143a5edf25ba0 ;;
-              aarch64) checksum=f7c7e11eb2e07f006e532a8aaac77b32f4527d305ac386c0c633ca6133d35ca9 ;;
+              x86_64) checksum=f97e49b1b02ec47930267463c8f1167971e1cef8b664ef98eabb891cdd420d40 ;;
+              aarch64) checksum=217d1f3386b158fa54c14e234bf59b060abfb955d511e2603e94ace0467796f8 ;;
             esac
             ;;
           windows)
             rust_target="${host_arch}-pc-windows-msvc"
             case "${host_arch}" in
-              x86_64) checksum=00f139da614dced87d3c3d4121c43eebdac3c1bf8a5ee86b9d80dfd71c8d70fd ;;
-              aarch64) checksum=58005a321c5dcb9c4457c0a13bb5d6a56a5793efaef429004edaa1db33019b59 ;;
+              x86_64) checksum=0dc87b5146cae6cc2f7dd73ba0c44d5937cdbb50b3937d6a5bb3b9a8f303876b ;;
+              aarch64) checksum=0d1c9c7694cc96d5d578fbc014b0dad3ee9672759a8647e2db36198ba9fa8297 ;;
             esac
             ;;
         esac
