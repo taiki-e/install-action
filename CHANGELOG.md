@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `mise@latest` to 2026.12.10.
+
 ## [2.91.3] - 2026-12-16
 
 - Update `mise@latest` to 2026.12.9.
