@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `uv@latest` to 0.13.17.
+
 - Update `syft@latest` to 1.58.0.
 
 - Update `osv-scanner@latest` to 2.8.0.
