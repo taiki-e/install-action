@@ -2,10 +2,45 @@
   "rust_crate": null,
   "template": null,
   "latest": {
-    "version": "2.7.1"
+    "version": "2.8.0"
   },
   "2": {
-    "version": "2.7.1"
+    "version": "2.8.0"
+  },
+  "2.8": {
+    "version": "2.8.0"
+  },
+  "2.8.0": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_linux_amd64",
+      "etag": "0x8DF5BE83FB86BD0",
+      "hash": "8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_darwin_amd64",
+      "etag": "0x8DF5BE83E4B2969",
+      "hash": "50661472be93586c427e9bcb285663570e1498f1fa6524e3de539cf6fe23b784"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe",
+      "etag": "0x8DF5BE840008C74",
+      "hash": "ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_linux_arm64",
+      "etag": "0x8DF5BE83DED7D84",
+      "hash": "ec0fa80a543d7d932b9dbc2e8dab5ccf683a10ca236dde51070509bb04a43f63"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_darwin_arm64",
+      "etag": "0x8DF5BE83E4D97AB",
+      "hash": "43dae2cfd45e3ccddeef50218a098a89b35e6f72aad500b94095cea58fad3ee8"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe",
+      "etag": "0x8DF5BE83E1047BE",
+      "hash": "ad51a823ef7550f29cd6d7d31167ee4943e1f97d8acfdcc6864334381aa4fd1e"
+    }
   },
   "2.7": {
     "version": "2.7.1"
