@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `osv-scanner@latest` to 2.8.0.
+
 - Update `mise@latest` to 2026.12.10.
 
 ## [2.91.3] - 2026-12-16
