@@ -31,11 +31,6 @@ const FOOTER: &str = "
 [cargo-binstall]: https://github.com/cargo-bins/cargo-binstall
 ";
 
-const DEPRECATED: &[(&str, &str)] = &[
-    ("mdbook-alerts", "included in `mdbook`"),
-    ("iai-callgrind-runner", "renamed to `gungraun-runner`"),
-];
-
 fn main() {
     let args: Vec<_> = env::args().skip(1).collect();
     if !args.is_empty() || args.iter().any(|arg| arg.starts_with('-')) {
@@ -142,9 +137,9 @@ fn main() {
             note: String::new(),
         };
 
-        if let Some(&(_, note)) = DEPRECATED.iter().find(|&&(name, _)| readme_entry.name == name) {
+        if let Some(note) = base_info.deprecated {
             readme_entry.name += " (deprecated)";
-            note.clone_into(&mut readme_entry.note);
+            readme_entry.note = note;
         }
         tools.push(readme_entry);
     }

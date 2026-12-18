@@ -38,18 +38,23 @@ fn main() {
 
     let workspace_root = workspace_root();
     let manifest_path = &workspace_root.join("manifests").join(format!("{package}.json"));
-    let download_cache_dir = &workspace_root.join("tools/codegen/tmp/cache").join(package);
-    fs::create_dir_all(manifest_path.parent().unwrap()).unwrap();
-    fs::create_dir_all(download_cache_dir).unwrap();
-
-    eprintln!("download cache: {}", download_cache_dir.display());
-
     let mut base_info: BaseManifest = serde_json::from_slice(
         &fs::read(workspace_root.join("tools/codegen/base").join(format!("{package}.json")))
             .unwrap(),
     )
     .unwrap();
     base_info.validate();
+    if let Some(reason) = &base_info.deprecated {
+        assert!(manifest_path.is_file(), "missing manifest for deprecated tool {package}");
+        eprintln!("skipping deprecated tool {package} ({reason})");
+        return;
+    }
+
+    let download_cache_dir = &workspace_root.join("tools/codegen/tmp/cache").join(package);
+    fs::create_dir_all(manifest_path.parent().unwrap()).unwrap();
+    fs::create_dir_all(download_cache_dir).unwrap();
+    eprintln!("download cache: {}", download_cache_dir.display());
+
     let repo = base_info
         .repository
         .strip_prefix(GITHUB_START)
@@ -114,12 +119,7 @@ fn main() {
 
         if let Some(crate_repository) = info.crate_.repository.clone() {
             if !crate_repository.to_lowercase().starts_with(&base_info.repository.to_lowercase()) {
-                // iai-callgrind-runner has been renamed to gungraun and there is no release as iai-callgrind-runner since it.
-                if package != "iai-callgrind-runner" {
-                    panic!(
-                        "repository {crate_repository} from crates.io differs from base manifest"
-                    );
-                }
+                panic!("repository {crate_repository} from crates.io differs from base manifest");
             }
         } else {
             panic!("crate metadata does not include a repository");
