@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.4] - 2026-12-18
+
 - Update `wasm-pack@latest` to 0.15.2.
 
 - Update `uv@latest` to 0.13.17.
@@ -8400,7 +8402,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.3...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.4...HEAD
+[2.91.4]: https://github.com/taiki-e/install-action/compare/v2.91.3...v2.91.4
 [2.91.3]: https://github.com/taiki-e/install-action/compare/v2.91.2...v2.91.3
 [2.91.2]: https://github.com/taiki-e/install-action/compare/v2.91.1...v2.91.2
 [2.91.1]: https://github.com/taiki-e/install-action/compare/v2.91.0...v2.91.1
