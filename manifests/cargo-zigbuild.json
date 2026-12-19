@@ -7,6 +7,44 @@
   "0.25": {
     "version": "0.25.0"
   },
+  "0.25.1": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-x86_64-unknown-linux-musl.tar.xz",
+      "etag": "0x8DF5D69EAF405AD",
+      "hash": "20a4b392889ff06823585df5df214db0ba10d083763efe2aa52f097f3fbb6715",
+      "bin": "cargo-zigbuild-x86_64-unknown-linux-musl/cargo-zigbuild"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-x86_64-apple-darwin.tar.xz",
+      "etag": "0x8DF5D69EA14D7BC",
+      "hash": "5e6c6f33239b0c22ec2ef168067f93b3dfbb37c4235fde44ec8490bc4186971f",
+      "bin": "cargo-zigbuild-x86_64-apple-darwin/cargo-zigbuild"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF5D69EA956E10",
+      "hash": "41f3d0b3c155c14d601e2c7a599b588de9e5b7a7ba57021a789d6b5164ba255a",
+      "bin": "cargo-zigbuild.exe"
+    },
+    "aarch64_linux_gnu": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-aarch64-unknown-linux-gnu.tar.xz",
+      "etag": "0x8DF5D69E99F954E",
+      "hash": "87ebabb438bd71cc31c1a8602dd9e1d7c227f84aa120f85d57b3477d3bab9c38",
+      "bin": "cargo-zigbuild-aarch64-unknown-linux-gnu/cargo-zigbuild"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-aarch64-apple-darwin.tar.xz",
+      "etag": "0x8DF5D69E9554B3C",
+      "hash": "3d4840346b8dbb613e8aebc1acaac98ce5f34925d305d3f46f1305e19ad7e3e0",
+      "bin": "cargo-zigbuild-aarch64-apple-darwin/cargo-zigbuild"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.1/cargo-zigbuild-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF5D69E94640FD",
+      "hash": "04080a71a56b186b5951a674263b5870bd46d31eeeb305906668aa6ec44c50fb",
+      "bin": "cargo-zigbuild.exe"
+    }
+  },
   "0.25.0": {
     "x86_64_linux_musl": {
       "url": "https://github.com/rust-cross/cargo-zigbuild/releases/download/v0.25.0/cargo-zigbuild-x86_64-unknown-linux-musl.tar.xz",
