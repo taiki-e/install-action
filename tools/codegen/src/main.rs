@@ -94,10 +94,10 @@ fn main() {
             }
             let version = version?;
             let mut semver_version = version.parse::<semver::Version>();
-            if semver_version.is_err() {
-                if let Some(default_major_version) = &base_info.default_major_version {
-                    semver_version = format!("{default_major_version}.{version}").parse();
-                }
+            if semver_version.is_err()
+                && let Some(default_major_version) = &base_info.default_major_version
+            {
+                semver_version = format!("{default_major_version}.{version}").parse();
             }
             let semver_version = semver_version.ok()?;
             if base_info.ignore.contains(&semver_version) {
@@ -133,12 +133,11 @@ fn main() {
     let mut has_build_metadata = false;
 
     let mut latest_only = false;
-    if let Some(version_range) = &base_info.version_range {
-        if version_range == "latest"
-            || version_range.starts_with('=') && !version_range.contains(',')
-        {
-            latest_only = true;
-        }
+    if let Some(version_range) = &base_info.version_range
+        && (version_range == "latest"
+            || version_range.starts_with('=') && !version_range.contains(','))
+    {
+        latest_only = true;
     }
 
     let has_manifest = manifest_path.is_file();
@@ -599,12 +598,10 @@ fn main() {
             eprintln!("getting sha256 hash for {url}");
             let hash = ring::digest::digest(&ring::digest::SHA256, &buf);
             let hash = format!("{hash:?}").strip_prefix("SHA256:").unwrap().to_owned();
-            if let Some(digest) = digest {
-                if hash != digest.strip_prefix("sha256:").unwrap() {
-                    panic!(
-                        "digest mismatch between GitHub release page and actually downloaded file"
-                    );
-                }
+            if let Some(digest) = digest
+                && hash != digest.strip_prefix("sha256:").unwrap()
+            {
+                panic!("digest mismatch between GitHub release page and actually downloaded file");
             }
             eprintln!("{hash} *{asset_name}");
             let bin_url = &url;
