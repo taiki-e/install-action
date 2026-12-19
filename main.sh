@@ -970,7 +970,7 @@ for tool in "${tools[@]}"; do
         fi
         mv -- "bin/protoc${exe}" "${bin_dir}/"
         mkdir -p -- "${include_dir}/"
-        cp -r -- include/. "${include_dir}/"
+        cp -R -- include/. "${include_dir}/"
         if [[ -z "${PROTOC:-}" ]]; then
           _bin_dir=$(canonicalize_windows_path "${bin_dir}")
           info "setting PROTOC environment variable to '${_bin_dir}/protoc${exe}'"
