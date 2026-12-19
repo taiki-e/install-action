@@ -6,6 +6,7 @@
   "asset_name": "${package}-${version}-${rust_target_arch}-${rust_target_os}.tar.gz",
   "version_range": ">= 1.236.0",
   "bin": "${package}-${version}-${rust_target_arch}-${rust_target_os}/${package}${exe}",
+  "ignore": ["1.254.2", "1.258.1", "1.258.2", "1.258.3"],
   "signing": {
     "version_range": ">= 1.241.2",
     "kind": {
