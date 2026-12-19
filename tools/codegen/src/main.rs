@@ -72,7 +72,7 @@ fn main() {
         let mut r: github::Releases = download_json(&format!(
             "{GITHUB_API_START}repos/{repo}/releases?per_page={per_page}&page={page}"
         ));
-        // If version_req is latest, it is usually sufficient to look at the latest 100 releases.
+        // Even a latest update needs older pages to find missing releases.
         if r.len() < per_page {
             releases.append(&mut r);
             break;
@@ -141,7 +141,8 @@ fn main() {
         }
     }
 
-    if manifest_path.is_file() {
+    let has_manifest = manifest_path.is_file();
+    if has_manifest {
         println!("loading pre-existing manifest {}", manifest_path.display());
         match serde_json::from_slice(&fs::read(manifest_path).unwrap()) {
             Ok(m) => {
@@ -176,9 +177,11 @@ fn main() {
         }
     }
 
+    let check_missing =
+        has_manifest && !latest_only && version_req.is_some_and(|req| req == "latest");
+    let version_range = base_info.version_range.as_deref().unwrap_or(">= 0.0.1"); // HACK: ignore pre-releases
     let version_req: semver::VersionReq = match version_req {
         _ if latest_only => {
-            let version_range = base_info.version_range.as_ref().unwrap();
             if version_range == "latest" {
                 // Exclude very recently released version from candidate for latest version.
                 let req = format!(
@@ -193,28 +196,25 @@ fn main() {
                 version_range.parse().unwrap()
             }
         }
-        None => match base_info.version_range {
-            Some(version_range) => version_range.parse().unwrap(),
-            None => ">= 0.0.1".parse().unwrap(), // HACK: ignore pre-releases
-        },
+        None => version_range.parse().unwrap(),
         Some(version_req) => {
             for version in manifests.map.keys() {
                 let Some(semver_version) = version.0.to_semver() else {
                     continue;
                 };
+                if check_missing && !semver_version.build.is_empty() {
+                    continue;
+                }
                 has_build_metadata |= !semver_version.build.is_empty();
                 if semver_version.pre.is_empty() {
                     semver_versions.insert(semver_version.clone());
                 }
             }
 
-            let req = if version_req == "latest" {
-                // TODO: this should check all missing versions
-                if manifests.map.is_empty() {
-                    format!("={}", releases.first_key_value().unwrap().0.0).parse().unwrap()
-                } else {
-                    format!(">={}", semver_versions.last().unwrap()).parse().unwrap()
-                }
+            let req = if check_missing {
+                version_range.parse().unwrap()
+            } else if version_req == "latest" {
+                format!("={}", releases.first_key_value().unwrap().0.0).parse().unwrap()
             } else {
                 version_req.parse().unwrap()
             };
@@ -231,6 +231,8 @@ fn main() {
             }
         });
 
+    // Recheck the highest recorded version even if we find newer releases first.
+    let existing_head = semver_versions.iter().rev().find(|v| version_req.matches(v)).cloned();
     let mut buf = vec![];
     let mut buf2 = vec![];
     for (Reverse(semver_version), (version, release)) in &releases {
@@ -238,17 +240,35 @@ fn main() {
             continue;
         }
 
-        // Specifically skip versions of xbuild with build metadata.
-        if base_info.rust_crate.as_deref() == Some("xbuild") && !semver_version.build.is_empty() {
+        // Backfilling a version with build metadata would disable all version aliases.
+        if (check_missing || base_info.rust_crate.as_deref() == Some("xbuild"))
+            && !semver_version.build.is_empty()
+        {
             continue;
         }
 
         let reverse_semver = Reverse(semver_version.clone().into());
+        let backfill = check_missing && existing_head.as_ref().is_some_and(|v| semver_version < v);
+        if backfill && manifests.map.contains_key(&reverse_semver) {
+            continue;
+        }
 
         let existing_manifest = manifests.map.get(&reverse_semver).cloned();
 
         if skip_existing_manifest_versions && existing_manifest.is_some() {
             eprintln!("Skipping {semver_version} already in manifest");
+            continue;
+        }
+
+        // An older release can appear before the crate providing its verification key.
+        if backfill
+            && signing_version_req.as_ref().is_some_and(|req| req.matches(semver_version))
+            && (package == "mise"
+                || base_info.signing.as_ref().unwrap().kind == SigningKind::MinisignBinstall)
+            && crates_io_info
+                .as_ref()
+                .is_some_and(|info| !info.versions.iter().any(|v| v.num == *semver_version))
+        {
             continue;
         }
 
@@ -344,14 +364,13 @@ fn main() {
                             eprintln!("done");
                         }
                         "cosign" => {
-                            let [checksum, bundle] =
+                            let [Some(checksum), Some(bundle)] =
                                 ["cosign_checksums.txt", "cosign_checksums.txt.sigstore.json"].map(
                                     |f| {
                                         let asset = release
                                             .assets
                                             .iter()
-                                            .find(|asset| asset.name.ends_with(f))
-                                            .unwrap();
+                                            .find(|asset| asset.name.ends_with(f))?;
                                         let download_cache =
                                             download_cache_dir.join(format!("{version}-{f}"));
                                         let url = &asset.browser_download_url;
@@ -366,9 +385,17 @@ fn main() {
                                             fs::write(&download_cache, &buf).unwrap();
                                             buf.clear();
                                         }
-                                        download_cache
+                                        Some(download_cache)
                                     },
+                                )
+                            else {
+                                // Retry incomplete maintenance releases on the next update.
+                                assert!(
+                                    backfill,
+                                    "missing verification files for {package}@{version}"
                                 );
+                                continue;
+                            };
                             eprint!("verifying checksum file for {package}@{version} ... ");
                             cmd!(
                                 "cosign",
@@ -425,6 +452,13 @@ fn main() {
                                     buf.clear();
                                 }
                                 *out = Some(download_cache);
+                            }
+                            if backfill
+                                && (checksum.is_none()
+                                    || (bundle.is_none()
+                                        && (certificate.is_none() || signature.is_none())))
+                            {
+                                continue;
                             }
                             let checksum = checksum.unwrap();
                             eprint!("verifying checksum file for {package}@{version} ... ");
@@ -798,7 +832,8 @@ fn main() {
             "omitting patch/minor version is not supported yet for package with build metadata"
         );
     } else if !semver_versions.is_empty() {
-        let mut prev_version = semver_versions.iter().next().unwrap();
+        // Don't promote an ineligible backfill if all versions are still cooling down.
+        let mut prev_version = if check_missing { None } else { semver_versions.first() };
         for version in &semver_versions {
             if releases[&Reverse(version.clone())].1.published_at > before {
                 continue; // Exclude very recently released version from candidate for latest and omitted versions.
@@ -828,15 +863,19 @@ fn main() {
                         version: version.clone().into(),
                     });
             }
-            prev_version = version;
+            if !check_missing || version_req.matches(version) {
+                prev_version = Some(version);
+            }
         }
-        manifests.map.insert(Reverse(Version::latest()), ManifestRef::Ref {
-            version: prev_version.clone().into(),
-        });
+        if let Some(version) = prev_version {
+            manifests.map.insert(Reverse(Version::latest()), ManifestRef::Ref {
+                version: version.clone().into(),
+            });
+        }
     }
 
     let ManifestRef::Ref { version: latest_version } =
-        manifests.map.first_key_value().expect("no versions found").1.clone()
+        manifests.map.get(&Reverse(Version::latest())).expect("no versions found").clone()
     else {
         unreachable!()
     };
