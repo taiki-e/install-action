@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `uv@latest` to 0.14.0.
+
 - Update `mise@latest` to 2026.12.11.
 
 - Update `kingfisher@latest` to 2.23.0.
