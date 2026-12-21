@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `protoc@latest` to 3.37.1.
+
 - Update `mise@latest` to 2026.12.14.
 
 - Update `just@latest` to 1.60.0.
