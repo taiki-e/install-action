@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.6] - 2026-12-21
+
 - Update `tombi@latest` to 1.12.1.
 
 - Update `sccache@latest` to 0.22.0.
@@ -8430,7 +8432,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.5...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.6...HEAD
+[2.91.6]: https://github.com/taiki-e/install-action/compare/v2.91.5...v2.91.6
 [2.91.5]: https://github.com/taiki-e/install-action/compare/v2.91.4...v2.91.5
 [2.91.4]: https://github.com/taiki-e/install-action/compare/v2.91.3...v2.91.4
 [2.91.3]: https://github.com/taiki-e/install-action/compare/v2.91.2...v2.91.3
