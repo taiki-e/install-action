@@ -1,8 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
-#[macro_use]
-mod process;
-
 use std::{
     cmp::Reverse,
     collections::{BTreeMap, BTreeSet},
@@ -20,6 +17,7 @@ use install_action_internal_codegen::{
     ManifestTemplateDownloadInfo, Manifests, SigningKind, Version, workspace_root,
 };
 use serde::de::DeserializeOwned;
+use test_helper::process::{CommandExt as _, cmd};
 
 const DEFAULT_COOLDOWN: u64 = 24;
 
@@ -407,8 +405,7 @@ fn main() {
                                 "--certificate-oidc-issuer",
                                 "https://accounts.google.com"
                             )
-                            .run()
-                            .unwrap();
+                            .run();
                             verified_checksum = Some(
                                 fs::read_to_string(checksum)
                                     .unwrap()
@@ -473,8 +470,7 @@ fn main() {
                                     "--certificate-oidc-issuer",
                                     "https://token.actions.githubusercontent.com"
                                 )
-                                .run()
-                                .unwrap();
+                                .run();
                             } else {
                                 cmd!(
                                     "cosign",
@@ -489,8 +485,7 @@ fn main() {
                                     "--certificate-oidc-issuer",
                                     "https://token.actions.githubusercontent.com"
                                 )
-                                .run()
-                                .unwrap();
+                                .run();
                             }
                             verified_checksum = Some(
                                 fs::read_to_string(checksum)
@@ -622,8 +617,7 @@ fn main() {
                             signer_workflow,
                             &download_cache
                         )
-                        .run()
-                        .unwrap();
+                        .run();
                     }
                     SigningKind::MinisignBinstall => {
                         let Some(crates_io_info) = &crates_io_info else {
