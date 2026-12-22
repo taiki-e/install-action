@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `dprint@latest` to 0.67.2.
+
 - Update `cargo-tarpaulin@latest` to 0.39.0.
 
 ## [2.91.6] - 2026-12-21
