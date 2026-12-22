@@ -204,7 +204,7 @@ download_and_extract() {
 
   mkdir -p -- "${tmp_dir}"
   (
-    cd -- "${tmp_dir}"
+    CDPATH='' cd -P -- "${tmp_dir}"
     download_and_checksum "${url}" "${checksum}"
     if [[ ${#tar_args[@]} -gt 0 ]]; then
       case "${url}" in
@@ -775,7 +775,7 @@ case "${host_os}" in
       url='https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-windows-amd64.exe'
       checksum='a6fc67fedaf9128a3309a1e2ebb8b986aeccf70122ee46d2cb4849e423f0c627'
       (
-        cd -- "${install_action_dir}/jq/bin"
+        CDPATH='' cd -P -- "${install_action_dir}/jq/bin"
         download_and_checksum "${url}" "${checksum}"
         mv -- tmp jq.exe
       )
@@ -913,7 +913,7 @@ for tool in "${tools[@]}"; do
         url="https://static.rust-lang.org/rustup/archive/${rustup_version}/${rust_target}/rustup-init${exe}"
         mkdir -p -- "${tmp_dir}"
         (
-          cd -- "${tmp_dir}"
+          CDPATH='' cd -P -- "${tmp_dir}"
           download_and_checksum "${url}" "${checksum}"
           mv -- tmp rustup-init
           case "${host_os}" in
@@ -960,7 +960,7 @@ for tool in "${tools[@]}"; do
       fi
       mkdir -p -- "${tmp_dir}"
       (
-        cd -- "${tmp_dir}"
+        CDPATH='' cd -P -- "${tmp_dir}"
         download_and_checksum "${url}" "${checksum}"
         if ! type -P unzip >/dev/null && [[ "${host_os}" == 'windows' ]]; then
           mv -- tmp tmp.zip

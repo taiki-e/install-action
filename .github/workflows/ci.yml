@@ -185,7 +185,7 @@ jobs:
             # CentOS 6's curl (7.19.7) has no curl has no --proto/--tlsv1.2.
             retry yum install -y gcc openssl-devel
             retry curl -fsSL --retry 10 https://curl.se/download/curl-7.34.0.tar.gz | tar xzf -
-            cd -- curl-*
+            CDPATH='' cd -P -- curl-*
             ./configure --prefix=/usr/local --with-ssl
             make
             make install

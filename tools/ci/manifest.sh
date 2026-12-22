@@ -3,7 +3,7 @@
 set -CeEuo pipefail
 IFS=$'\n\t'
 trap -- 's=$?; printf >&2 "%s\n" "${0##*/}:${LINENO}: \`${BASH_COMMAND}\` exit with ${s}"; exit ${s}' ERR
-cd -- "$(dirname -- "$0")"/../..
+CDPATH='' cd -P -- "$(dirname -- "$0")"/../..
 
 bail() {
   printf >&2 'error: %s\n' "$*"
