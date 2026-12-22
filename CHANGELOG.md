@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `wasmtime@latest` to 52.0.0.
+
 - Update `trunk@latest` to 0.22.3.
 
 - Update `prek@latest` to 0.6.2.
