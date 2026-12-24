@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `wasmtime@latest` to 52.0.1.
+
 - Update `tombi@latest` to 1.12.3.
 
 - Update `osv-scanner@latest` to 2.8.1.
