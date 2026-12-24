@@ -7,6 +7,62 @@
   "2": {
     "version": "2.5.1"
   },
+  "2.6.0": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF61B92CEE0675",
+      "hash": "8777f1ed84f04a5951e1d556599e5ab5fbd25ce7f547e324a9392b7c82db958f",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF61B92C6A9CB3",
+      "hash": "77d0ec57093c79df1ae6401455e96a37f896d8bd6dbdeae361d75d04553f9eb2",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF61B93525263E",
+      "hash": "23d8b2abd6dc70d7f01865c98d84995893819db19343d9fa8acea6bb9751b5b3",
+      "bin": [
+        "kache.exe",
+        "kache-engine.exe"
+      ]
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF61B931BD6E92",
+      "hash": "5e7e27f5fedf0370003ea36f1c18b5493d58f0802830026a6d818fd2748cf7f0",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF61B92B26B421",
+      "hash": "19aaff0c47a40168ca41e633975be12f4b19e8df1dac288d7c787094f82d1f4f",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF61B92B5B44B2",
+      "hash": "b35a224e2fb3e101089a79d8cea2f251ee9cf99ef1db05f30c491fcc10010580",
+      "bin": [
+        "kache.exe",
+        "kache-engine.exe"
+      ]
+    }
+  },
   "2.5": {
     "version": "2.5.1"
   },
