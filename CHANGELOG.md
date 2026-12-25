@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `kache@latest` to 2.6.0.
+
 - Update `cargo-leptos@latest` to 0.3.14.
 
 ## [2.91.8] - 2026-12-24
