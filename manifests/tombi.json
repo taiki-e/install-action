@@ -2,13 +2,85 @@
   "rust_crate": null,
   "template": null,
   "latest": {
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
   "1": {
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
   "1.12": {
-    "version": "1.12.3"
+    "version": "1.12.5"
+  },
+  "1.12.6": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF6220EF2D3C5E",
+      "hash": "5448404fc0e09107037bd8ad5e2e25a5ffdccd0a4f1c1480b48d6b4d16bc3c9c",
+      "bin": "tombi-cli-1.12.6-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF6220EF7565B0",
+      "hash": "b2401d54ae2fd8e4894f8dfc70d48a8f9dcd0ca07a6b104b634608152eaa1220",
+      "bin": "tombi-cli-1.12.6-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF6220EBD2753D",
+      "hash": "5da8117fdadc6ae0968a38daba3bb4aa26b10bee84285cbbb9f5ff85bf6d9703"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF6220EE91EB2B",
+      "hash": "ed7922c2b435a6c45b31d8b10342134f8fcc02a0047f5cafd160d986f42c14ec",
+      "bin": "tombi-cli-1.12.6-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF6220EEA4C1AA",
+      "hash": "9d4075fefe2357db5920e6b753f2a836ac6820c2eda135b246f0e956b66c9939",
+      "bin": "tombi-cli-1.12.6-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF6220EE74C010",
+      "hash": "ac1813a0fbc17ea78fe253bb7a2f84fd552c6f37b554d78dcd4ff765d5432650"
+    }
+  },
+  "1.12.5": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF61D26DC8D9BF",
+      "hash": "231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2",
+      "bin": "tombi-cli-1.12.5-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF61D26CDC69F0",
+      "hash": "df94e38632caffb4ba38c210b0cdef986a7374eea71fb10ae74e3eedc887b756",
+      "bin": "tombi-cli-1.12.5-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF61D26D6C5A05",
+      "hash": "5a267843649122a12e8ee9e9452a0c6d7d46456861e5979fe685b59cccd80e66"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF61D26BD3241F",
+      "hash": "f87a646da094ee712a283faa6fc68d24044f976edbad83a5b195263107eac37a",
+      "bin": "tombi-cli-1.12.5-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF61D26BB253A5",
+      "hash": "ac90037b2e73327454549454d75c8afd43a10de2757a6b3af6f5a4c51210a109",
+      "bin": "tombi-cli-1.12.5-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF61D26BE5D3BA",
+      "hash": "80b59dfa57218b44f8c7ec67af1739202bd8416f9412682d9db6095a5bcb67a1"
+    }
   },
   "1.12.4": {
     "x86_64_linux_musl": {
