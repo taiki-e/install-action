@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `tombi@latest` to 1.12.5.
+
 - Update `sccache@latest` to 0.23.0.
 
 - Update `mold@latest` to 3.1.0.
