@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `wasm-bindgen@latest` to 0.2.131.
+
 - Update `tombi@latest` to 1.12.6.
 
 - Update `mise@latest` to 2026.12.17.
