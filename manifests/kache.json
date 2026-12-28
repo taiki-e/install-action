@@ -10,6 +10,62 @@
   "2.6": {
     "version": "2.6.0"
   },
+  "2.6.1": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF6447A617DB0C",
+      "hash": "3a7632357b7eaa6f470bd6ed157cab92be81681c56999d5a966d721c390a9e03",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF6447A6117994",
+      "hash": "b4271f86d6551b25a62334e5ba866649919864959881914ec6a76e837fe00314",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF6447A5FB992A",
+      "hash": "3bba1fa01998af2652bfef6fec93772ef44959511eef723d516c3ea30ffa45c1",
+      "bin": [
+        "kache.exe",
+        "kache-engine.exe"
+      ]
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF6447A4EDA24A",
+      "hash": "7ca3eb864b2ae61a72d4ee1067c512002d77380300b14360d3bd8b942a9e63bd",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF6447A52C8785",
+      "hash": "4c5aa2cd45593a492ac9c31dcd671285e67861dab977b274daef8b392abca9da",
+      "bin": [
+        "kache",
+        "kache-engine"
+      ]
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.1/kache-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF6447A4EF9BE2",
+      "hash": "0455e89be70d6a7b2fd1c5a2ed9068b568c27ee309b394d4b7dc91836c955454",
+      "bin": [
+        "kache.exe",
+        "kache-engine.exe"
+      ]
+    }
+  },
   "2.6.0": {
     "x86_64_linux_musl": {
       "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-unknown-linux-musl.tar.gz",
