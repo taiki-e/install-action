@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.12] - 2026-12-28
+
 - Support `mold` on macOS and install `mold-link` on Windows ([#2102](https://github.com/taiki-e/install-action/pull/2102), thanks @nazar-pc).
 
 - Update `mise@latest` to 2026.12.20.
@@ -8504,7 +8506,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.11...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.12...HEAD
+[2.91.12]: https://github.com/taiki-e/install-action/compare/v2.91.11...v2.91.12
 [2.91.11]: https://github.com/taiki-e/install-action/compare/v2.91.10...v2.91.11
 [2.91.10]: https://github.com/taiki-e/install-action/compare/v2.91.9...v2.91.10
 [2.91.9]: https://github.com/taiki-e/install-action/compare/v2.91.8...v2.91.9
