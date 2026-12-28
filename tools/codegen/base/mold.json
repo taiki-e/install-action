@@ -2,7 +2,7 @@
   "repository": "https://github.com/rui314/mold",
   "license_markdown": "[MIT](https://github.com/rui314/mold/blob/main/LICENSE)",
   "tag_prefix": "v",
-  "version_range": ">= 2.42.1",
+  "version_range": ">= 3.1.0",
   "platform": {
     "x86_64_linux_gnu": {
       "asset_name": "${package}-${version}-x86_64-linux.tar.gz",
@@ -13,13 +13,20 @@
     },
     "x86_64_windows": {
       "asset_name": "${package}-${version}-x86_64-windows.zip",
-      "bin": "bin/mold"
+      "bin": ["bin/mold${exe}", "bin/mold-lib${exe}", "bin/mold-link${exe}"]
     },
     "aarch64_linux_gnu": {
       "asset_name": "${package}-${version}-aarch64-linux.tar.gz",
       "bin": [
         "${package}-${version}-aarch64-linux/bin/mold",
         "${package}-${version}-aarch64-linux/bin/ld.mold"
+      ]
+    },
+    "aarch64_macos": {
+      "asset_name": "${package}-${version}-arm64-macos.tar.gz",
+      "bin": [
+        "${package}-${version}-arm64-macos/bin/mold",
+        "${package}-${version}-arm64-macos/bin/ld64.mold"
       ]
     }
   }
