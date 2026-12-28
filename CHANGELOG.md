@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Support `mold` on macOS and install `mold-link` on Windows ([#2102](https://github.com/taiki-e/install-action/pull/2102), thanks @nazar-pc).
+
 - Update `mise@latest` to 2026.12.20.
 
 ## [2.91.11] - 2026-12-27
