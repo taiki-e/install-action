@@ -1,25 +1,6 @@
 {
   "rust_crate": null,
-  "template": {
-    "x86_64_linux_gnu": {
-      "url": "https://github.com/rui314/mold/releases/download/v${version}/mold-${version}-x86_64-linux.tar.gz",
-      "bin": [
-        "mold-${version}-x86_64-linux/bin/mold",
-        "mold-${version}-x86_64-linux/bin/ld.mold"
-      ]
-    },
-    "x86_64_windows": {
-      "url": "https://github.com/rui314/mold/releases/download/v${version}/mold-${version}-x86_64-windows.zip",
-      "bin": "bin/mold"
-    },
-    "aarch64_linux_gnu": {
-      "url": "https://github.com/rui314/mold/releases/download/v${version}/mold-${version}-aarch64-linux.tar.gz",
-      "bin": [
-        "mold-${version}-aarch64-linux/bin/mold",
-        "mold-${version}-aarch64-linux/bin/ld.mold"
-      ]
-    }
-  },
+  "template": null,
   "latest": {
     "version": "3.1.0"
   },
@@ -31,16 +12,41 @@
   },
   "3.1.0": {
     "x86_64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-x86_64-linux.tar.gz",
       "etag": "0x8DF617651636896",
-      "hash": "9254744b9abdc64614d3a1fdd9b651344f5e41d2519e1a17dc41ff65a37bd76d"
+      "hash": "9254744b9abdc64614d3a1fdd9b651344f5e41d2519e1a17dc41ff65a37bd76d",
+      "bin": [
+        "mold-3.1.0-x86_64-linux/bin/mold",
+        "mold-3.1.0-x86_64-linux/bin/ld.mold"
+      ]
     },
     "x86_64_windows": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-x86_64-windows.zip",
       "etag": "0x8DF617652F396E2",
-      "hash": "7809959a179e9d8f466e840656c92db50d6b7ad31fc02db66bb747d058c8ca82"
+      "hash": "7809959a179e9d8f466e840656c92db50d6b7ad31fc02db66bb747d058c8ca82",
+      "bin": [
+        "bin/mold.exe",
+        "bin/mold-lib.exe",
+        "bin/mold-link.exe"
+      ]
     },
     "aarch64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-aarch64-linux.tar.gz",
       "etag": "0x8DF61765063672C",
-      "hash": "0d909d590c4e4bdba49722cf7a6c5afabc1475823d27e5af677eb58bb8f4118e"
+      "hash": "0d909d590c4e4bdba49722cf7a6c5afabc1475823d27e5af677eb58bb8f4118e",
+      "bin": [
+        "mold-3.1.0-aarch64-linux/bin/mold",
+        "mold-3.1.0-aarch64-linux/bin/ld.mold"
+      ]
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.1.0/mold-3.1.0-arm64-macos.tar.gz",
+      "etag": "0x8DF6176508F010A",
+      "hash": "32602187f7f472116b528c996ff0f2b6ec86c0f63f2fc0aeb166e5006ac4ba30",
+      "bin": [
+        "mold-3.1.0-arm64-macos/bin/mold",
+        "mold-3.1.0-arm64-macos/bin/ld64.mold"
+      ]
     }
   },
   "3.0": {
@@ -48,16 +54,28 @@
   },
   "3.0.0": {
     "x86_64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-x86_64-linux.tar.gz",
       "etag": "0x8DF22C41E044096",
-      "hash": "6c90d4a474c7c0409dfb575be03a5345878ac14fdba18de8b40fa58c60121189"
+      "hash": "6c90d4a474c7c0409dfb575be03a5345878ac14fdba18de8b40fa58c60121189",
+      "bin": [
+        "mold-3.0.0-x86_64-linux/bin/mold",
+        "mold-3.0.0-x86_64-linux/bin/ld.mold"
+      ]
     },
     "x86_64_windows": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-x86_64-windows.zip",
       "etag": "0x8DF22C41E000DEA",
-      "hash": "1421fccaf7efee77e53f1dc365f90acb791bedff6be486aed0c0313393e6b8ec"
+      "hash": "1421fccaf7efee77e53f1dc365f90acb791bedff6be486aed0c0313393e6b8ec",
+      "bin": "bin/mold"
     },
     "aarch64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v3.0.0/mold-3.0.0-aarch64-linux.tar.gz",
       "etag": "0x8DF22C41D48BDBA",
-      "hash": "52c759d3689babaea4c42af2f31062a74ab83e17ffb5a8090232534c67b70577"
+      "hash": "52c759d3689babaea4c42af2f31062a74ab83e17ffb5a8090232534c67b70577",
+      "bin": [
+        "mold-3.0.0-aarch64-linux/bin/mold",
+        "mold-3.0.0-aarch64-linux/bin/ld.mold"
+      ]
     }
   },
   "2": {
@@ -68,16 +86,28 @@
   },
   "2.42.1": {
     "x86_64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v2.42.1/mold-2.42.1-x86_64-linux.tar.gz",
       "etag": "0x8DF0FF0371FA9AF",
-      "hash": "6ff270c9bf07d2bec5c98aa324eb7c4daf6a1a4d815c05ff1708049616047855"
+      "hash": "6ff270c9bf07d2bec5c98aa324eb7c4daf6a1a4d815c05ff1708049616047855",
+      "bin": [
+        "mold-2.42.1-x86_64-linux/bin/mold",
+        "mold-2.42.1-x86_64-linux/bin/ld.mold"
+      ]
     },
     "x86_64_windows": {
+      "url": "https://github.com/rui314/mold/releases/download/v2.42.1/mold-2.42.1-x86_64-windows.zip",
       "etag": "0x8DF0FF037239CE2",
-      "hash": "ce38c5d5d6a5169e05883d598592b367976a9575abfafcdc49889fcc788b51c0"
+      "hash": "ce38c5d5d6a5169e05883d598592b367976a9575abfafcdc49889fcc788b51c0",
+      "bin": "bin/mold"
     },
     "aarch64_linux_gnu": {
+      "url": "https://github.com/rui314/mold/releases/download/v2.42.1/mold-2.42.1-aarch64-linux.tar.gz",
       "etag": "0x8DF0FF03693F3E6",
-      "hash": "16b025652d3d7456689e6025a77e1903bb2a15e7630877c26cc133f5df95b9c6"
+      "hash": "16b025652d3d7456689e6025a77e1903bb2a15e7630877c26cc133f5df95b9c6",
+      "bin": [
+        "mold-2.42.1-aarch64-linux/bin/mold",
+        "mold-2.42.1-aarch64-linux/bin/ld.mold"
+      ]
     }
   }
 }
