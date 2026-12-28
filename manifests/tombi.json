@@ -10,6 +10,78 @@
   "1.12": {
     "version": "1.12.8"
   },
+  "1.12.10": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF64D447BD6260",
+      "hash": "632201daaf811923bce6a8104da1f4a62fdf2e0a443b840904dc07a73cf39a64",
+      "bin": "tombi-cli-1.12.10-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF64D4463CD819",
+      "hash": "87712b8335ecae97fddee2509ddcac3728b876a9292396cafbf8d84cd7883e39",
+      "bin": "tombi-cli-1.12.10-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF64D446FA39A8",
+      "hash": "bb4a3cbe0ea88ac465c20fcfe57ab8b7fb6f82cf7aa584bc74e2e1861083105d"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF64D446F473C6",
+      "hash": "a168fd635fc52626bd634f7b254e5af51f7847f16a0e21485e572a2433bad4a0",
+      "bin": "tombi-cli-1.12.10-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF64D4475F19A4",
+      "hash": "5eb6e8b18ecfb828964ec1ca51763f6039a760768bdbcc1c458b2b4efd3f183e",
+      "bin": "tombi-cli-1.12.10-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.10/tombi-cli-1.12.10-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF64D44F9A8BBE",
+      "hash": "ea82b7665d13bcdaa1205d47d1b4834b912c50d3f445d4a462f0ecb9ee23b2fb"
+    }
+  },
+  "1.12.9": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF64799D13E906",
+      "hash": "5d79cca42574e36a856a8d84b927bdc62ecabbddc4264c2b1e0a905ae0d4023a",
+      "bin": "tombi-cli-1.12.9-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF64799B6A69BD",
+      "hash": "d121e5765d5d3759587f26987578ae422000574b8c8d737c8836c238643f0fe2",
+      "bin": "tombi-cli-1.12.9-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF64799C29C02B",
+      "hash": "0753b9285a25b6527095ef283a40db938cc1af55372421372f20812f770cc539"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF6479A0E94638",
+      "hash": "44b1be2f4dc0ba2292e145246328dab234632c2863f4ac06ab36c394656bd74b",
+      "bin": "tombi-cli-1.12.9-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF6479A215306C",
+      "hash": "1dfba3ac36907f63e501713c2c7bbacd632c55ef3d29c7ab8e12801141b57bf3",
+      "bin": "tombi-cli-1.12.9-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.9/tombi-cli-1.12.9-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF6479A3C9BF09",
+      "hash": "4eeec26b96ddda2823257daa7b00545427b337d655b410728c40d4d77c66535d"
+    }
+  },
   "1.12.8": {
     "x86_64_linux_musl": {
       "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.8/tombi-cli-1.12.8-x86_64-unknown-linux-musl.tar.gz",
