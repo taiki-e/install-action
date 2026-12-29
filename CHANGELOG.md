@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `mise@latest` to 2026.12.21.
+
 - Update `kache@latest` to 2.6.1.
 
 - Update `cargo-make@latest` to 0.38.0.
