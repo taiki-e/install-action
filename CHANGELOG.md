@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `cargo-make@latest` to 0.38.0.
+
 ## [2.91.12] - 2026-12-28
 
 - Support `mold` on macOS and install `mold-link` on Windows ([#2102](https://github.com/taiki-e/install-action/pull/2102), thanks @nazar-pc).
