@@ -2,13 +2,49 @@
   "rust_crate": null,
   "template": null,
   "latest": {
-    "version": "1.12.8"
+    "version": "1.12.10"
   },
   "1": {
-    "version": "1.12.8"
+    "version": "1.12.10"
   },
   "1.12": {
-    "version": "1.12.8"
+    "version": "1.12.10"
+  },
+  "1.12.11": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF656EED66707B",
+      "hash": "526c5f97d356a40d0d242b9c8c967065918f8a9d62a2a88285ca68052a51a2a3",
+      "bin": "tombi-cli-1.12.11-x86_64-unknown-linux-musl/tombi"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-apple-darwin.tar.gz",
+      "etag": "0x8DF656EEC748D5C",
+      "hash": "97cf0940c801c399e3419bae54c405037dac15c3d58f324e12c3796965fda986",
+      "bin": "tombi-cli-1.12.11-x86_64-apple-darwin/tombi"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-x86_64-pc-windows-msvc.zip",
+      "etag": "0x8DF656EED7C9E98",
+      "hash": "4b8efb030559909f8026e9b49877be899492ca8b067c9657e7470edb08dbbb4b"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-unknown-linux-musl.tar.gz",
+      "etag": "0x8DF656EEC7CA226",
+      "hash": "2fa68baebde8f731a87d0e897cb8fc305945674855adb41275a6f42c190ef639",
+      "bin": "tombi-cli-1.12.11-aarch64-unknown-linux-musl/tombi"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-apple-darwin.tar.gz",
+      "etag": "0x8DF656EEC770328",
+      "hash": "c18679afac44e373d49ba75b9d1cff0878f4b615866809ca9441a4314d59b654",
+      "bin": "tombi-cli-1.12.11-aarch64-apple-darwin/tombi"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/tombi-toml/tombi/releases/download/v1.12.11/tombi-cli-1.12.11-aarch64-pc-windows-msvc.zip",
+      "etag": "0x8DF656EEC8F51CC",
+      "hash": "c2669dc063ee376e8e9c13116bb0dc137a53cabe62e979092dbe51927ce889a4"
+    }
   },
   "1.12.10": {
     "x86_64_linux_musl": {
