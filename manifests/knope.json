@@ -7,6 +7,38 @@
   "0.24": {
     "version": "0.24.0"
   },
+  "0.24.1": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-unknown-linux-musl.tgz",
+      "etag": "0x8DF66A52FE65D0B",
+      "hash": "e98e022f9528408a98028b454cdc46bc727b3197b6c3c0c71e647c2f17349ac7",
+      "bin": "knope-x86_64-unknown-linux-musl/knope"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-apple-darwin.tgz",
+      "etag": "0x8DF66A52FB2D226",
+      "hash": "f7be9f3038483d0be0c30ebb1e90d295591fe138273f1bb6ca9951ebd6dae421",
+      "bin": "knope-x86_64-apple-darwin/knope"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-pc-windows-msvc.tgz",
+      "etag": "0x8DF66A52F9A8365",
+      "hash": "8402b09fccdfc7516762029c3fdd44dd97983399d1ecabbe9aa633dd1be4f314",
+      "bin": "knope-x86_64-pc-windows-msvc/knope.exe"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-aarch64-unknown-linux-musl.tgz",
+      "etag": "0x8DF66A52FA7941F",
+      "hash": "422f302423288a32bc75b84df3bdd6bd7af8b5387f4ea3203986f4365dbc144d",
+      "bin": "knope-aarch64-unknown-linux-musl/knope"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-aarch64-apple-darwin.tgz",
+      "etag": "0x8DF66A52FA0494F",
+      "hash": "039af13ea1daae93aa622159b96bbbdc4fbcb9b16958ef3eee86470c2ad22935",
+      "bin": "knope-aarch64-apple-darwin/knope"
+    }
+  },
   "0.24.0": {
     "x86_64_linux_musl": {
       "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-x86_64-unknown-linux-musl.tgz",
