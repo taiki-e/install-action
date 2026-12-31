@@ -5,11 +5,11 @@ default-run = "generate-manifest"
 
 [dependencies]
 install-action-manifest-schema = { path = "../manifest-schema" }
+aws-lc-rs = { version = "1", default-features = false, features = ["aws-lc-sys"] }
 flate2 = "1"
 fs-err = "3"
 jiff = { version = "1", default-features = false, features = ["std", "serde"] }
 minisign-verify = "0.3"
-ring = "0.17"
 semver = { version = "1", features = ["serde"] }
 serde = "1"
 serde_derive = "1"
@@ -18,7 +18,7 @@ taiki-e-test-helper = { version = "0.3", features = ["process"] }
 tar = "0.4"
 toml = { version = "1", default-features = false, features = ["parse", "serde"] }
 # TODO: call curl command instead of using ureq?
-ureq = { version = "2", features = ["json"] }
+ureq = "3.6" # Uses aws-lc-rs by default since 3.6.
 
 [lints]
 workspace = true

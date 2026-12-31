@@ -5,12 +5,14 @@ use std::{
     collections::{BTreeMap, BTreeSet},
     env,
     ffi::OsStr,
-    io::Read as _,
+    fmt::Write as _,
+    io::{BufReader, Read as _},
     path::{Path, PathBuf},
     sync::{LazyLock, RwLock},
     time::Duration,
 };
 
+use aws_lc_rs::digest;
 use fs_err as fs;
 use install_action_internal_codegen::{
     BaseManifest, HostPlatform, Manifest, ManifestDownloadInfo, ManifestRef, ManifestTemplate,
@@ -317,10 +319,7 @@ fn main() {
                                 eprintln!("already downloaded");
                             } else {
                                 download_to_buf(&url, &mut buf);
-                                let hash = ring::digest::digest(&ring::digest::SHA256, &buf);
-                                if format!("{hash:?}").strip_prefix("SHA256:").unwrap()
-                                    != v.checksum
-                                {
+                                if sha256(&buf) != v.checksum {
                                     panic!("checksum mismatch for {url}");
                                 }
                                 let decoder = flate2::read::GzDecoder::new(&*buf);
@@ -564,8 +563,13 @@ fn main() {
                 Path::new(&url).file_name().unwrap().to_str().unwrap()
             ));
             let response = download(&url);
-            let etag =
-                response.header("etag").expect("binary should have an etag").replace('\"', "");
+            let etag = response
+                .headers()
+                .get("etag")
+                .expect("binary should have an etag")
+                .to_str()
+                .unwrap()
+                .replace('"', "");
 
             if let Some(ManifestRef::Real(ref manifest)) = existing_manifest {
                 if let Some(entry) = manifest.download_info.get(&platform) {
@@ -585,14 +589,13 @@ fn main() {
                 eprintln!("already downloaded");
                 fs::File::open(download_cache).unwrap().read_to_end(&mut buf).unwrap(); // Not buffered because it is read at once.
             } else {
-                response.into_reader().read_to_end(&mut buf).unwrap();
+                response.into_body().into_reader().read_to_end(&mut buf).unwrap();
                 eprintln!("download complete");
                 fs::write(download_cache, &buf).unwrap();
             }
 
             eprintln!("getting sha256 hash for {url}");
-            let hash = ring::digest::digest(&ring::digest::SHA256, &buf);
-            let hash = format!("{hash:?}").strip_prefix("SHA256:").unwrap().to_owned();
+            let hash = sha256(&buf);
             if let Some(digest) = digest
                 && hash != digest.strip_prefix("sha256:").unwrap()
             {
@@ -632,7 +635,7 @@ fn main() {
                             eprintln!("already downloaded");
                             minisign_verify::Signature::from_file(sig_download_cache).unwrap()
                         } else {
-                            let buf = download(&url).into_string().unwrap();
+                            let buf = download(&url).body_mut().read_to_string().unwrap();
                             eprintln!("download complete");
                             fs::write(sig_download_cache, &buf).unwrap();
                             minisign_verify::Signature::decode(&buf).unwrap()
@@ -651,8 +654,7 @@ fn main() {
                             eprintln!("already downloaded");
                         } else {
                             download_to_buf(&url, &mut buf2);
-                            let hash = ring::digest::digest(&ring::digest::SHA256, &buf2);
-                            if format!("{hash:?}").strip_prefix("SHA256:").unwrap() != v.checksum {
+                            if sha256(&buf2) != v.checksum {
                                 panic!("checksum mismatch for {url}");
                             }
                             let decoder = flate2::read::GzDecoder::new(&*buf2);
@@ -1019,6 +1021,15 @@ fn replace_vars(
     s
 }
 
+fn sha256(buf: &[u8]) -> String {
+    let hash = digest::digest(&digest::SHA256, buf);
+    let mut hex = String::with_capacity(hash.as_ref().len() * 2);
+    for byte in hash.as_ref() {
+        write!(hex, "{byte:02x}").unwrap();
+    }
+    hex
+}
+
 struct GitHubTokens {
     // In my experience, only api.github.com have severe rate limit.
     // https://api.github.com/
@@ -1065,7 +1076,15 @@ static GITHUB_TOKENS: LazyLock<GitHubTokens> = LazyLock::new(|| {
 });
 
 #[track_caller]
-fn download(url: &str) -> ureq::Response {
+fn download(url: &str) -> ureq::http::Response<ureq::Body> {
+    static AGENT: LazyLock<ureq::Agent> = LazyLock::new(|| {
+        ureq::Agent::config_builder()
+            .timeout_connect(Some(Duration::from_secs(30)))
+            .max_redirects(5)
+            .build()
+            .new_agent()
+    });
+
     let mut token = GITHUB_TOKENS.get(url);
     let mut retry = 0;
     let mut retry_time = 0;
@@ -1076,14 +1095,14 @@ fn download(url: &str) -> ureq::Response {
     }
     let mut last_error;
     loop {
-        let mut req = ureq::get(url);
+        let mut req = AGENT.get(url);
         if let Some(token) = &token {
-            req = req.set("Authorization", &format!("Bearer {token}"));
+            req = req.header("Authorization", format!("Bearer {token}"));
         }
         if is_github_api {
             req = req
-                .set("Accept", "application/vnd.github+json")
-                .set("X-GitHub-Api-Version", "2022-11-28");
+                .header("Accept", "application/vnd.github+json")
+                .header("X-GitHub-Api-Version", "2022-11-28");
         }
         match req.call() {
             Ok(res) => return res,
@@ -1108,12 +1127,14 @@ fn download(url: &str) -> ureq::Response {
 
 #[track_caller]
 fn download_to_buf(url: &str, buf: &mut Vec<u8>) {
-    download(url).into_reader().read_to_end(buf).unwrap();
+    download(url).into_body().into_reader().read_to_end(buf).unwrap();
 }
 
 #[track_caller]
 fn download_json<T: DeserializeOwned>(url: &str) -> T {
-    download(url).into_json().unwrap()
+    // GitHub release lists can exceed the 10 MiB limit of Body::read_json.
+    let reader = BufReader::new(download(url).into_body().into_reader());
+    serde_json::from_reader(reader).unwrap()
 }
 
 #[allow(dead_code)]
