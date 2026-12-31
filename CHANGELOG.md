@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [2.91.14] - 2026-12-31
+
 - Update `zizmor@latest` to 1.34.0.
 
 - Update `tombi@latest` to 1.12.11.
@@ -8524,7 +8526,8 @@ Note: This release is considered a breaking change because installing on version
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.13...HEAD
+[Unreleased]: https://github.com/taiki-e/install-action/compare/v2.91.14...HEAD
+[2.91.14]: https://github.com/taiki-e/install-action/compare/v2.91.13...v2.91.14
 [2.91.13]: https://github.com/taiki-e/install-action/compare/v2.91.12...v2.91.13
 [2.91.12]: https://github.com/taiki-e/install-action/compare/v2.91.11...v2.91.12
 [2.91.11]: https://github.com/taiki-e/install-action/compare/v2.91.10...v2.91.11
