@@ -1,0 +1,48 @@
+{
+  "rust_crate": "groma",
+  "template": {
+    "x86_64_linux_gnu": {
+      "url": "https://github.com/CramBL/groma/releases/download/v${version}/groma-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/CramBL/groma/releases/download/v${version}/groma-x86_64-apple-darwin.tar.gz"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/CramBL/groma/releases/download/v${version}/groma-x86_64-pc-windows-msvc.zip"
+    },
+    "aarch64_linux_gnu": {
+      "url": "https://github.com/CramBL/groma/releases/download/v${version}/groma-aarch64-unknown-linux-gnu.tar.gz"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/CramBL/groma/releases/download/v${version}/groma-aarch64-apple-darwin.tar.gz"
+    }
+  },
+  "latest": {
+    "version": "0.5.0"
+  },
+  "0.5": {
+    "version": "0.5.0"
+  },
+  "0.5.0": {
+    "x86_64_linux_gnu": {
+      "etag": "0x8DF5960AB98FE7B",
+      "hash": "09ea66a3b471269feb5592bf5d43af7a3f04344e48694eecb58868740129f217"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF5960AB265781",
+      "hash": "7580e642c957d24ed11c5af83bef2bdd0a6cdb56fc45e0af8abd89f4c180f34f"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF5960AB26CC29",
+      "hash": "0926a9e7758a6edbc099d6faed73bd363731aff7a3e38751995822f2ac9bc938"
+    },
+    "aarch64_linux_gnu": {
+      "etag": "0x8DF5960AB21EFA9",
+      "hash": "05f910aba6995e5e76cf959e208f3a022bdf0a6b5ffd51e0ce7227bf5f551f4e"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF5960AB1D87D2",
+      "hash": "a91b351ded5ab943370cd8232c088d5a5387b219deb1e5ed6d69e7f204a8b5d7"
+    }
+  }
+}

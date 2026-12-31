@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/CramBL/groma",
+  "license_markdown": "[MIT](https://github.com/CramBL/groma/blob/trunk/LICENSE-MIT) OR [Apache-2.0](https://github.com/CramBL/groma/blob/trunk/LICENSE-APACHE)",
+  "tag_prefix": "v",
+  "rust_crate": "${package}",
+  "version_range": ">= 0.5.0",
+  "asset_name": "${package}-${rust_target}.tar.gz",
+  "platform": {
+    "x86_64_linux_gnu": {},
+    "aarch64_linux_gnu": {},
+    "x86_64_macos": {},
+    "aarch64_macos": {},
+    "x86_64_windows": {
+      "asset_name": "${package}-${rust_target}.zip"
+    }
+  }
+}
