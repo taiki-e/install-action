@@ -7,6 +7,33 @@
   "3": {
     "version": "3.2.0"
   },
+  "3.3.0": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-x86_64-unknown-linux-musl",
+      "etag": "0x8DF6647D4209400",
+      "hash": "c25be2fcb9085bc584ecd48c938546e3c3dbd2a5d2fef44bb4138c5d93482a79"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-x86_64-apple-darwin",
+      "etag": "0x8DF664B373A26C2",
+      "hash": "2cd620a6b7ad69810847b796486736e44ba219b4f16afb9d29df0147f44dfd60"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-x86_64-pc-windows-msvc.exe",
+      "etag": "0x8DF6647F0D66121",
+      "hash": "99fa73bc6dd5fbcd7108fe4a45e48b5815562740e741d03c6ea9717c969d9cad"
+    },
+    "aarch64_linux_gnu": {
+      "url": "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-aarch64-unknown-linux-gnu",
+      "etag": "0x8DF6647D642CE93",
+      "hash": "e8f869bbc3cee7ab27af8a553a98a9e751ec49216135e43b7497ad75540b1547"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/01mf02/jaq/releases/download/v3.3.0/jaq-aarch64-apple-darwin",
+      "etag": "0x8DF664B4C680333",
+      "hash": "6592cdbdaaab17a321887772c511eaf953678e96b34e048bfe0a649f73d93a3b"
+    }
+  },
   "3.2": {
     "version": "3.2.0"
   },
