@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `knope@latest` to 0.24.1.
+
 - Update `jaq@latest` to 3.3.0.
 
 - Update `cargo-make@latest` to 0.38.1.
