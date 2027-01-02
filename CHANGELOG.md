@@ -10,6 +10,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Update `typos@latest` to 1.54.0.
+
 ## [2.91.16] - 2027-01-01
 
 - Update `xh@latest` to 0.26.4.
